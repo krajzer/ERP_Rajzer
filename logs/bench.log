@@ -1,0 +1,62 @@
+2025-09-24 11:07:39,312 DEBUG cd epnext && python3 -m venv env
+2025-09-24 11:07:41,923 DEBUG cd epnext && /home/konrad/epnext/env/bin/python -m pip install --quiet --upgrade pip
+2025-09-24 11:07:43,398 DEBUG cd epnext && /home/konrad/epnext/env/bin/python -m pip install --quiet wheel
+2025-09-24 11:07:44,670 LOG Getting frappe
+2025-09-24 11:07:44,670 DEBUG cd epnext/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-09-24 11:07:48,616 LOG Installing frappe
+2025-09-24 11:07:48,617 DEBUG cd /home/konrad/epnext && /home/konrad/epnext/env/bin/python -m pip install --quiet --upgrade -e /home/konrad/epnext/apps/frappe 
+2025-09-24 11:08:21,603 DEBUG cd /home/konrad/epnext/apps/frappe && yarn install --check-files
+2025-09-24 11:08:22,608 ERROR There was a problem while creating epnext
+2025-09-24 11:13:20,234 WARNING /home/konrad/.local/bin/bench init epnext --frappe-branch version-15 executed with exit code 1
+2025-09-24 11:18:33,488 INFO /home/konrad/.local/bin/bench new-site nexterp.local
+2025-09-24 11:19:05,076 INFO /home/konrad/.local/bin/bench new-site nexterp.local
+2025-09-24 11:21:21,646 INFO /home/konrad/.local/bin/bench new-site nexterp.local
+2025-09-24 11:21:51,532 INFO /home/konrad/.local/bin/bench list-sites
+2025-09-24 11:22:13,586 INFO /home/konrad/.local/bin/bench get-app erpnext --branch version-15
+2025-09-24 11:22:13,964 LOG Getting erpnext
+2025-09-24 11:22:13,964 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-09-24 11:22:17,993 LOG Installing erpnext
+2025-09-24 11:22:17,994 DEBUG cd /home/konrad/epnext && /home/konrad/epnext/env/bin/python -m pip install --quiet --upgrade -e /home/konrad/epnext/apps/erpnext 
+2025-09-24 11:22:30,619 DEBUG cd /home/konrad/epnext/apps/erpnext && yarn install --check-files
+2025-09-24 11:22:31,311 DEBUG bench build --app erpnext
+2025-09-24 11:22:31,433 INFO /home/konrad/.local/bin/bench build --app erpnext
+2025-09-24 11:30:34,357 INFO /home/konrad/.local/bin/bench --site nexterp.local install-app erpnext
+2025-09-24 11:33:34,153 INFO /home/konrad/.local/bin/bench --site nexterp.local install-app erpnext
+2025-09-24 11:34:04,805 INFO /home/konrad/.local/bin/bench drop-site nexterp.local --force
+2025-09-24 11:35:00,138 INFO /home/konrad/.local/bin/bench drop-site nexterp.local --force
+2025-09-24 11:35:23,437 INFO /home/konrad/.local/bin/bench new-site nexterp.local
+2025-09-24 11:36:47,118 INFO /home/konrad/.local/bin/bench --site nexterp.local install-app erpnext
+2025-09-24 11:38:27,811 INFO /home/konrad/.local/bin/bench start
+2025-09-24 11:38:27,816 WARNING /home/konrad/.local/bin/bench start executed with exit code 1
+2025-09-24 11:39:19,453 INFO /home/konrad/.local/bin/bench start
+2025-09-24 11:39:19,458 WARNING /home/konrad/.local/bin/bench start executed with exit code 1
+2025-09-24 11:40:03,744 INFO /home/konrad/.local/bin/bench start
+2025-09-24 11:40:03,749 WARNING /home/konrad/.local/bin/bench start executed with exit code 1
+2025-09-24 11:42:46,747 INFO /home/konrad/.local/bin/bench start
+2025-09-24 11:42:46,751 WARNING /home/konrad/.local/bin/bench start executed with exit code 1
+2025-09-24 11:43:13,697 INFO /home/konrad/.local/bin/bench --site nexterp.local serve
+2025-09-24 11:49:28,810 INFO /home/konrad/.local/bin/bench setup production konrad
+2025-09-24 11:49:28,811 WARNING superuser privileges required for this command
+2025-09-24 11:50:23,090 INFO /home/konrad/.local/bin/bench setup production konrad
+2025-09-24 11:50:23,095 DEBUG sudo /home/konrad/.local/share/pipx/venvs/frappe-bench/bin/python -m pip install ansible
+2025-09-24 11:50:53,240 DEBUG bench setup role fail2ban
+2025-09-24 11:50:53,242 WARNING /home/konrad/.local/bin/bench setup production konrad executed with exit code 1
+2025-09-24 11:51:35,871 INFO /home/konrad/.local/bin/bench setup production konrad
+2025-09-24 11:51:35,880 DEBUG sudo /home/konrad/.local/share/pipx/venvs/frappe-bench/bin/python -m pip install ansible
+2025-09-24 11:51:36,559 DEBUG bench setup role fail2ban
+2025-09-24 11:51:36,687 INFO /home/konrad/.local/bin/bench setup role fail2ban
+2025-09-24 11:51:36,691 WARNING /home/konrad/.local/bin/bench setup role fail2ban executed with exit code 1
+2025-09-24 11:51:36,880 WARNING bench setup role fail2ban executed with exit code 1
+2025-09-24 11:51:36,881 WARNING /home/konrad/.local/bin/bench setup production konrad executed with exit code 1
+2025-09-24 11:52:12,486 INFO /home/konrad/.local/bin/bench setup supervisor
+2025-09-24 11:52:12,490 WARNING /home/konrad/.local/bin/bench setup supervisor executed with exit code 1
+2025-09-24 11:52:12,803 INFO /home/konrad/.local/bin/bench setup nginx
+2025-09-24 11:53:23,066 INFO /home/konrad/.local/bin/bench setup supervisor
+2025-09-24 11:53:23,246 LOG Updated supervisord.conf: 'chmod' changed from '0700                       ; sockef file mode (default 0700)' to '0760'
+2025-09-24 11:53:23,246 LOG Updated supervisord.conf: 'chown' changed from '' to 'konrad:konrad'
+2025-09-24 11:53:23,610 INFO /home/konrad/.local/bin/bench setup nginx
+2025-09-24 11:53:55,208 INFO /home/konrad/.local/bin/bench worker --queue short,default
+2025-09-24 11:53:55,235 INFO /home/konrad/.local/bin/bench worker --queue long,default,short
+2025-09-24 11:53:55,390 INFO /home/konrad/.local/bin/bench schedule
+2025-09-24 12:03:42,248 INFO /home/konrad/.local/bin/bench list-sites
+2025-09-24 12:03:56,858 INFO /home/konrad/.local/bin/bench --site nexterp.local show-config

@@ -1,0 +1,12 @@
+2025-09-24 11:53:55,953 Worker rq:worker:ce1fee43053f484aba5f550d7efadea6 started with PID 12774, version 1.15.1
+2025-09-24 11:53:55,953 Subscribing to channel rq:pubsub:ce1fee43053f484aba5f550d7efadea6
+2025-09-24 11:53:55,955 *** Listening on home-konrad-epnext:long, home-konrad-epnext:default, home-konrad-epnext:short...
+2025-09-24 11:53:55,955 Cleaning registries for queue: home-konrad-epnext:long
+2025-09-24 11:53:55,956 Cleaning registries for queue: home-konrad-epnext:default
+2025-09-24 11:53:55,957 Cleaning registries for queue: home-konrad-epnext:short
+2025-09-24 11:53:56,026 Worker rq:worker:74590f0985f64434bc467fd671082762 started with PID 12773, version 1.15.1
+2025-09-24 11:53:56,026 Subscribing to channel rq:pubsub:74590f0985f64434bc467fd671082762
+2025-09-24 11:53:56,028 *** Listening on home-konrad-epnext:short, home-konrad-epnext:default...
+2025-09-24 12:20:56,204 Cleaning registries for queue: home-konrad-epnext:long
+2025-09-24 12:20:56,207 Cleaning registries for queue: home-konrad-epnext:default
+2025-09-24 12:20:56,211 Cleaning registries for queue: home-konrad-epnext:short
