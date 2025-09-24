@@ -16,5 +16,15 @@
         "required": [],
         "idx": 2,
         "version": "15.80.0"
+    },
+    "frappe_theme": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "dc38e6a6369f69ff59dd47312e026e35f4d796da",
+            "branch": "master"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "0.0.1"
     }
 }

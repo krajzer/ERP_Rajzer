@@ -60,3 +60,18 @@
 2025-09-24 11:53:55,390 INFO /home/konrad/.local/bin/bench schedule
 2025-09-24 12:03:42,248 INFO /home/konrad/.local/bin/bench list-sites
 2025-09-24 12:03:56,858 INFO /home/konrad/.local/bin/bench --site nexterp.local show-config
+2025-09-24 12:42:05,381 INFO /home/konrad/.local/bin/bench get-app frappe_theme https://github.com/frappe/frappe_theme.git
+2025-09-24 12:42:05,392 LOG Getting frappe_theme
+2025-09-24 12:42:05,392 DEBUG cd ./apps && git clone https://github.com/frappe/frappe_theme.git  --depth 1 --origin upstream
+2025-09-24 12:42:06,469 LOG Installing frappe_theme
+2025-09-24 12:42:06,470 DEBUG cd /home/konrad/epnext && /home/konrad/epnext/env/bin/python -m pip install --quiet --upgrade -e /home/konrad/epnext/apps/frappe_theme 
+2025-09-24 12:42:10,293 DEBUG cd /home/konrad/epnext/apps/frappe_theme && yarn install --check-files
+2025-09-24 12:42:12,399 DEBUG bench build --app frappe_theme
+2025-09-24 12:42:12,542 INFO /home/konrad/.local/bin/bench build --app frappe_theme
+2025-09-24 12:42:15,009 DEBUG cd /home/konrad/epnext && sudo supervisorctl restart epnext-web:
+2025-09-24 12:42:17,503 DEBUG cd /home/konrad/epnext && sudo supervisorctl restart epnext-workers:
+2025-09-24 12:42:19,078 INFO /home/konrad/.local/bin/bench worker --queue short,default
+2025-09-24 12:42:19,080 INFO /home/konrad/.local/bin/bench worker --queue long,default,short
+2025-09-24 12:42:19,085 INFO /home/konrad/.local/bin/bench schedule
+2025-09-24 12:42:21,185 INFO /home/konrad/.local/bin/bench install-app frappe_theme
+2025-09-24 12:42:21,891 INFO /home/konrad/.local/bin/bench build

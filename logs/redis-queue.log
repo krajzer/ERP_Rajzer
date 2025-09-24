@@ -7,3 +7,8 @@
 12769:M 24 Sep 2025 11:53:55.029 # Server initialized
 12769:M 24 Sep 2025 11:53:55.029 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
 12769:M 24 Sep 2025 11:53:55.030 * Ready to accept connections
+12769:M 24 Sep 2025 12:42:19.605 * 100 changes in 300 seconds. Saving...
+12769:M 24 Sep 2025 12:42:19.606 * Background saving started by pid 16650
+16650:C 24 Sep 2025 12:42:19.616 * DB saved on disk
+16650:C 24 Sep 2025 12:42:19.617 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+12769:M 24 Sep 2025 12:42:19.706 * Background saving terminated with success

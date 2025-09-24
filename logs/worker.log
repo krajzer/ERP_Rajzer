@@ -10,3 +10,16 @@
 2025-09-24 12:20:56,204 Cleaning registries for queue: home-konrad-epnext:long
 2025-09-24 12:20:56,207 Cleaning registries for queue: home-konrad-epnext:default
 2025-09-24 12:20:56,211 Cleaning registries for queue: home-konrad-epnext:short
+2025-09-24 12:42:17,711 Worker 74590f0985f64434bc467fd671082762 [PID 12773]: warm shut down requested
+2025-09-24 12:42:17,711 Worker ce1fee43053f484aba5f550d7efadea6 [PID 12774]: warm shut down requested
+2025-09-24 12:42:17,714 Unsubscribing from channel rq:pubsub:ce1fee43053f484aba5f550d7efadea6
+2025-09-24 12:42:17,714 Unsubscribing from channel rq:pubsub:74590f0985f64434bc467fd671082762
+2025-09-24 12:42:19,580 Worker rq:worker:db7618c139854539b85d9e90cfc8d2fc started with PID 16641, version 1.15.1
+2025-09-24 12:42:19,581 Subscribing to channel rq:pubsub:db7618c139854539b85d9e90cfc8d2fc
+2025-09-24 12:42:19,582 *** Listening on home-konrad-epnext:short, home-konrad-epnext:default...
+2025-09-24 12:42:19,583 Cleaning registries for queue: home-konrad-epnext:short
+2025-09-24 12:42:19,585 Cleaning registries for queue: home-konrad-epnext:default
+2025-09-24 12:42:19,610 Worker rq:worker:00f2b2832b2e460dbbdbcd643f2cabda started with PID 16642, version 1.15.1
+2025-09-24 12:42:19,610 Subscribing to channel rq:pubsub:00f2b2832b2e460dbbdbcd643f2cabda
+2025-09-24 12:42:19,613 *** Listening on home-konrad-epnext:long, home-konrad-epnext:default, home-konrad-epnext:short...
+2025-09-24 12:42:19,614 Cleaning registries for queue: home-konrad-epnext:long
